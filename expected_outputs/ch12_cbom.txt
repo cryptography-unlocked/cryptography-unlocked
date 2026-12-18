@@ -1,0 +1,18 @@
+prio file            line  algorithm                 status
+1    payments.py       11  MD5                       broken (classical)
+2    messaging.py       1  X25519                    vulnerable (Shor)
+2    messaging.py       1  Ed25519                   vulnerable (Shor)
+2    messaging.py       6  X25519                    vulnerable (Shor)
+2    payments.py        7  RSA                       vulnerable (Shor)
+2    server.pem         0  cert ECDSA secp256r1      vulnerable (Shor)
+2    server.pem         0  cert ECDSA secp384r1      vulnerable (Shor)
+2    sso_config.yaml    2  RSA                       vulnerable (Shor)
+2    sso_config.yaml    5  RSA                       vulnerable (Shor)
+2    sso_config.yaml    5  ECC (ECDH/ECDSA)          vulnerable (Shor)
+3    messaging.py       2  AES                       OK with 256-bit keys
+3    messaging.py       6  AES                       OK with 256-bit keys
+3    sso_config.yaml    5  AES                       OK with 256-bit keys
+
+13 findings written to cbom.json and cbom.csv
+
+13 findings written to cbom.json and cbom.csv

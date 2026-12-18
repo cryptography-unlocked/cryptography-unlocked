@@ -1,0 +1,10 @@
+Connected to localhost:37685
+  Protocol   : TLSv1.3
+  Cipher     : TLS_AES_256_GCM_SHA384
+  Subject    : CN=localhost,O=Book Lab,C=OM
+  Issuer     : CN=Book Lab Issuing CA,O=Book Lab,C=OM
+  Valid      : 2026-12-18 to 2027-02-03 (47 days)
+  Public key : EC secp256r1
+  Signed with: sha256 by the issuer's key
+  SANs       : localhost
+Untrusting client refused: unable to get local issuer certificate

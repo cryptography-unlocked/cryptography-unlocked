@@ -1,0 +1,9 @@
+BUG 1  key recovered by trying timestamps (seed=1797599255)
+BUG 2  second message recovered: New vault code is 4417-2093-8851. 
+       fixed: nonces differ -> True | decrypts: New vault code is 
+BUG 3 '=='           : first    0.1 us | last    5.6 us | ratio  58.6
+BUG 3 compare_digest: first  169.3 us | last  133.6 us | ratio   0.8
+       '==' takes longer the more of the guess is correct;
+       compare_digest does not.
+BUG 4  hard-coded secret found by a regex scan:
+       ['booklab_demo_7f3c9a1e5b2d4f60a8c1']

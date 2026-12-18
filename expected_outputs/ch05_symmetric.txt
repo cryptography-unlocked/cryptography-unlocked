@@ -1,0 +1,7 @@
+Avalanche, toy cipher :   3.1% of bits change
+Avalanche, AES-128    :  49.8% of bits change (ideal 50%)
+
+Round trip: encrypt + decrypt, including file I/O
+  1 MB | AESGCM:     3.2 ms | ChaCha20Poly1305:     2.0 ms
+ 10 MB | AESGCM:    31.3 ms | ChaCha20Poly1305:    20.0 ms
+ 50 MB | AESGCM:   155.5 ms | ChaCha20Poly1305:   146.8 ms

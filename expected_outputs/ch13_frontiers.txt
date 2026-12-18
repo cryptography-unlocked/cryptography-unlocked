@@ -1,0 +1,9 @@
+Honest prover, 5 rounds: [True, True, True, True, True]
+Cheater, 1-bit challenge  : passed 206/400 (about 50%)
+Cheater, 20 rounds in a row: probability 2^-20 = 0.0000010
+Cheater, 256-bit challenge: passed 0/50
+Simulated transcript verifies: True
+
+First salary, encrypted: 4501302630386659152084319095082086313140 ...
+Total computed without decrypting any salary: 3660
+Check: 3660

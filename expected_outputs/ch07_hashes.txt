@@ -1,0 +1,17 @@
+Cracked 3 of 4 unsalted hashes in 0.01 ms:
+  amal  -> sunshine
+  badr  -> muscat2026
+  chen  -> dragon
+
+Argon2id (64 MiB, 3 passes): 152 ms per guess
+verify('sunshine') : True
+verify('Sunshine') : False
+same password, different salt -> different hash: True
+A 10-million-word dictionary: about 18 days per user on one core
+
+HMAC-SHA256 tag   : cc9990485c39d8f508227423886ca3df ...
+valid tag accepted: True
+
+Forged message ends with  : b'&role=admin'
+Server accepts forgery    : True
+Same trick against HMAC   : False

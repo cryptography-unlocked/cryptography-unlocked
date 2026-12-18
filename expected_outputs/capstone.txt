@@ -1,0 +1,4 @@
+keys for alice: alice.public.json (share), alice.private.json (secret)
+keys for bob: bob.public.json (share), bob.private.json (secret)
+report.txt -> report.txt.ss (1249 bytes)
+signature OK, decrypted 33 bytes -> report.txt.out

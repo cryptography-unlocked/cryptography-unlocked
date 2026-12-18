@@ -1,0 +1,8 @@
+Wrote logo.png, logo_ecb.png (outline visible), logo_cbc.png (noise)
+Distinct plaintext blocks: 39 of 12000; distinct ECB ciphertext blocks: 39
+
+GCM: one flipped bit -> InvalidTag, message rejected
+GCM: wrong associated data -> InvalidTag, message rejected
+GCM: untouched message -> Pay 100 OMR to account 1234
+
+Padding oracle recovered: Exam answers: 1-B, 2-D, 3-A

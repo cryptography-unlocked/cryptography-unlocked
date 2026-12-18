@@ -1,0 +1,15 @@
+VIOLATION payments.py:11     MD5                  prohibited - replace now
+PLAN      messaging.py:1     X25519               migrate by 2030-12-31
+PLAN      messaging.py:1     Ed25519              migrate by 2030-12-31
+PLAN      messaging.py:6     X25519               migrate by 2030-12-31
+PLAN      payments.py:7      RSA                  migrate by 2030-12-31
+PLAN      server.pem:0       cert ECDSA secp256r1 migrate by 2030-12-31
+PLAN      server.pem:0       cert ECDSA secp384r1 migrate by 2030-12-31
+PLAN      sso_config.yaml:2  RSA                  migrate by 2030-12-31
+PLAN      sso_config.yaml:5  RSA                  migrate by 2030-12-31
+PLAN      sso_config.yaml:5  ECC (ECDH/ECDSA)     migrate by 2030-12-31
+OK        messaging.py:2     AES                  approved
+OK        messaging.py:6     AES                  approved
+OK        sso_config.yaml:5  AES                  approved
+
+Summary: {'VIOLATION': 1, 'PLAN': 9, 'OK': 3}

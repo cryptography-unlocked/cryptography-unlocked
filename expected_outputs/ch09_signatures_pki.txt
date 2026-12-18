@@ -1,0 +1,13 @@
+Ed25519 signature: 64 bytes, verifies OK
+One changed byte -> InvalidSignature
+
+Same r in both signatures: True
+Private key recovered from two signatures: True
+        root: CN=Book Lab Root CA,O=Book Lab,C=OM
+              valid until 2036-12-15
+intermediate: CN=Book Lab Issuing CA,O=Book Lab,C=OM
+              valid until 2031-12-17
+      server: CN=localhost,O=Book Lab,C=OM
+              valid until 2027-02-03
+Chain verified: localhost -> Book Lab Issuing CA -> Book Lab Root CA
+Wrote server.pem (leaf + intermediate), server.key and root.pem

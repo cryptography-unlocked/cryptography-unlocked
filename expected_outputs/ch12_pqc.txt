@@ -1,0 +1,14 @@
+secret s                    : [83, 37, 55, 40]
+solved without noise        : [83, 37, 55, 40] -> True
+solved WITH small noise     : [94, 19, 37, 12] -> False
+
+Key establishment        public key  ciphertext  time (us)
+  ML-KEM-768 (encaps.)      1184 B      1088 B       36.9
+  X25519 (exchange)           32 B        32 B       29.5
+
+Signatures               public key   signature  sign (us)
+  ML-DSA-65                 1952 B      3309 B      269.7
+  Ed25519                     32 B        64 B       43.5
+  RSA-3072 (DER key)         422 B       384 B      958.8
+
+Hybrid key agreed: True | bytes sent by Alice: 1120

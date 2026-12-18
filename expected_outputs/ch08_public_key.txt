@@ -1,0 +1,11 @@
+DH public values A, B : 8 19
+Shared secrets        : 2 2
+ECDH shared points    : (80, 87) (80, 87)
+
+Toy RSA  n=899865755743 (bits=40)  c=482575387929
+Decrypted: HI
+Attacker factored n: 863299 x 1042357 -> recovers HI
+
+RSA-OAEP: wrapped key 384 bytes; plaintext:
+  Quarterly results: confidential
+X25519 hybrid: overhead 60 bytes; Bob reads: Meet at the library at 9

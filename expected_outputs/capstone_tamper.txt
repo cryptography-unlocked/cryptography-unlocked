@@ -1,0 +1,2 @@
+exit status: 1
+REJECTED: the file is not authentic or has been modified

@@ -1,0 +1,5 @@
+jwt:
+  algorithm: RS256
+tls:
+  min_version: TLSv1.2
+  ciphers: ECDHE-RSA-AES128-GCM-SHA256

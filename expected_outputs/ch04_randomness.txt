@@ -1,0 +1,12 @@
+Victim's reset code : 3073552927
+Attacker's guess    : 3073552927
+Prediction correct  : True
+
+secrets.token_hex(16)     : 9a5c2c278302d30608ec2ee77194b482
+secrets.token_urlsafe(16) : peXXMKS8yH-xetlmqftkSw
+secrets.randbelow(10**6)  : 479208
+
+encryption key : 80929bf88e1633e741000a7c9d5737ac ...
+MAC key        : 71cfc66cf7753c28d29e090340966843 ...
+keys differ    : True
+reproducible   : True

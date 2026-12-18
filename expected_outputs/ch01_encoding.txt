@@ -1,0 +1,8 @@
+ASCII codes : [77, 101, 101, 116, 32, 97, 116, 32] ...
+Binary      : 01001101 01100101 01100101 ...
+Hex         : 4d65657420617420746865206c6962726172792061742039
+Base64      : TWVldCBhdCB0aGUgbGlicmFyeSBhdCA5
+Decoded     : Meet at the library at 9
+XOR-masked  : 173f3f2e7a3b2e7a2e323f7a363338283b28237a3b2e7a63
+Unmasked    : Meet at the library at 9
+Brute force : key=0x5A -> Meet at the library at 9
